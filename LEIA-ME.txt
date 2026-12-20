@@ -1,0 +1,18 @@
+ATUALIZANDO O APP (versão 0.3)
+1. Extraia este zip, entre na pasta CarLauncher, selecione TUDO (Ctrl+A) e arraste para o GitHub
+   (Add file > Upload files). Os arquivos de mesmo nome são substituídos. Commit changes.
+2. Espere a compilação (aba Actions) e baixe o MeuPainel-apk.
+3. DESINSTALE o Meu Painel antigo da multimídia antes de instalar o novo
+   (cada compilação do GitHub usa uma assinatura diferente).
+
+MAPA SEM INTERNET (faça uma vez, com internet na multimídia)
+1. Conecte a multimídia no Wi-Fi de casa ou no hotspot do celular.
+2. Abra o Meu Painel, toque em "Mapa" e espere o GPS achar você (ou arraste o mapa até sua cidade).
+3. Toque em "Baixar mapa". Ele salva uns 15 km ao redor, e depois o mapa funciona sem internet,
+   inclusive com CarPlay ou Zlink. Para outra região, repita no lugar.
+
+NO MODO MAPA
+A temperatura do motor e a velocidade ficam sobre o mapa, sempre visíveis.
+
+FOTO DO SEU CARRO (opcional)
+Envie um PNG chamado carro.png para a pasta app/src/main/res/drawable-nodpi/ do repositório.
